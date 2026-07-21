@@ -99,14 +99,6 @@ I enjoy solving complex product challenges through clean architecture, reusable 
 
 ---
 
-# 📊 GitHub Analytics
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aarchi-ayoub&theme=react-dark&hide_border=true"/>
-</p>
-
----
-
 # 🤝 Let's Connect
 
 <div align="center">
